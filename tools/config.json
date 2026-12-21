@@ -1,0 +1,33 @@
+{
+ "n": 3461,
+ "name": "Seed Starting Watering Calculator",
+ "function": "estimates watering for seed trays: litres per week, per plant and across the season",
+ "palette": "#a3e635",
+ "layout": "ledger",
+ "port": 34610,
+ "defaults": [
+  48.0,
+  2.5,
+  8.0,
+  20.0
+ ],
+ "result": [
+  768.0,
+  96.0,
+  16.0,
+  13.71
+ ],
+ "inputs": [
+  "Plants / pots",
+  "Litres per plant per week",
+  "Weeks",
+  "Rain offset (%)"
+ ],
+ "outputs": [
+  "Total litres",
+  "Litres per week",
+  "Litres per plant (season)",
+  "Average litres per day"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 106 V58 M60 62 #a3e63542 62 30 48 30 30 #a3e63548 32 58 44 60 62 M60 52 #a3e63578 52 90 38 90 20 #a3e63572 22 62 34 60 52\" fill=\"none\" stroke=\"#a3e635\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M24 106 H96\" stroke=\"#a3e635\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>"
+}
